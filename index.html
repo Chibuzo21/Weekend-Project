@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Join Us – Maplewood Community Hub</title>
+  </head>
+
+  <body>
+    <header>
+      <img
+        src="logo.svg"
+        alt="Maplewood Community Hub Logo"
+        width="400"
+        height="=200" />
+      <h1>Maplewood Community Hub</h1>
+      <p>Bringing our neighbourhood together — one event at a time.</p>
+
+      <nav>
+        <a href="index.html">Home</a> | <a href="events.html">Events</a> |
+        <a href="contact.html">Join Us</a>
+      </nav>
+    </header>
+
+    <hr />
+
+    <main>
+      <h2>Join the Maplewood Community</h2>
+      <p>
+        Fill in the form below to become a member. Membership is
+        <strong>completely free</strong>
+        and gives you access to event updates, the monthly newsletter, and
+        voting rights on community decisions.
+      </p>
+
+      <form action="#" method="post">
+        <!-- <fieldset>
+          <legend>Your Details</legend> -->
+
+        <p>
+          <label for="first-name">First Name:</label><br />
+          <input
+            type="text"
+            id="first-name"
+            name="first_name"
+            placeholder="e.g. Sarah"
+            required />
+        </p>
+
+        <p>
+          <label for="last-name">Last Name:</label><br />
+          <input
+            type="text"
+            id="last-name"
+            name="last_name"
+            placeholder="e.g. Johnson"
+            required />
+        </p>
+
+        <p>
+          <label for="email">Email Address:</label><br />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="e.g. sarah@email.com"
+            required />
+        </p>
+
+        <p>
+          <label for="phone">Phone Number (optional):</label><br />
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="e.g. 555-0100" />
+        </p>
+
+        <p>
+          <label for="address">Home Street Address:</label><br />
+          <input
+            type="text"
+            id="address"
+            name="address"
+            placeholder="e.g. 14 Oak Lane"
+            required />
+        </p>
+
+        <p>
+          <label for="dob">Date of Birth:</label><br />
+          <input type="date" id="dob" name="dob" required />
+        </p>
+        <!-- </fieldset> -->
+
+        <br />
+
+        <!-- <fieldset>
+          <legend>Membership Type</legend> -->
+        <p>Please select the membership that applies to you:</p>
+
+        <p>
+          <input
+            type="radio"
+            id="individual"
+            name="membership"
+            value="individual"
+            required />
+          <label for="individual">Individual (just me)</label>
+        </p>
+
+        <p>
+          <input type="radio" id="family" name="membership" value="family" />
+          <label for="family"
+            >Family (up to 5 members at the same address)</label
+          >
+        </p>
+
+        <p>
+          <input type="radio" id="senior" name="membership" value="senior" />
+          <label for="senior">Senior (age 60+)</label>
+        </p>
+
+        <p>
+          <input type="radio" id="youth" name="membership" value="youth" />
+          <label for="youth"
+            >Youth (under 18, parent/guardian must also register)</label
+          >
+        </p>
+        <!-- </fieldset> -->
+
+        <br />
+
+        <!-- <fieldset>
+          <legend>Your Interests</legend> -->
+        <p>Tick all the areas you'd like to be involved in:</p>
+
+        <p>
+          <input
+            type="checkbox"
+            id="gardening"
+            name="interests"
+            value="gardening" />
+          <label for="gardening"> Gardening & Park Maintenance</label>
+        </p>
+
+        <p>
+          <input type="checkbox" id="sports" name="interests" value="sports" />
+          <label for="sports"> Sports & Fitness</label>
+        </p>
+
+        <p>
+          <input
+            type="checkbox"
+            id="bookclub"
+            name="interests"
+            value="bookclub" />
+          <label for="bookclub"> Book Club</label>
+        </p>
+
+        <p>
+          <input
+            type="checkbox"
+            id="volunteering"
+            name="interests"
+            value="volunteering" />
+          <label for="volunteering">Volunteering & Event Help</label>
+        </p>
+
+        <p>
+          <input type="checkbox" id="arts" name="interests" value="arts" />
+          <label for="arts"> Arts & Crafts</label>
+        </p>
+
+        <p>
+          <input type="checkbox" id="kids" name="interests" value="kids" />
+          <label for="kids"> Children's Activities</label>
+        </p>
+        <!-- </fieldset> -->
+
+        <br />
+
+        <!-- <fieldset>
+          <legend>A Bit More About You</legend> -->
+
+        <p>
+          <label for="referral">How did you hear about us?</label><br />
+          <select id="referral" name="referral">
+            <option value="">-- Please choose --</option>
+            <option value="neighbour">A neighbour told me</option>
+            <option value="flyer">I saw a flyer</option>
+            <option value="social">Social media</option>
+            <option value="school">Through my child's school</option>
+            <option value="search">I searched online</option>
+            <option value="other">Other</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="message">Anything you'd like us to know? (optional)</label
+          ><br />
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            cols="50"
+            placeholder="e.g. I'm new to the area and looking to meet people..."></textarea>
+        </p>
+
+        <p>
+          <input
+            type="checkbox"
+            id="newsletter"
+            name="newsletter"
+            value="yes" />
+          <label for="newsletter"
+            >Yes, I'd like to receive the monthly Maplewood newsletter by
+            email.</label
+          >
+        </p>
+        <!-- </fieldset> -->
+
+        <br />
+
+        <p>
+          <button type="submit">Submit My Application</button>
+          <button type="reset">Clear Form</button>
+        </p>
+      </form>
+
+      <hr />
+
+      <section>
+        <h2>Other Ways to Get in Touch</h2>
+        <p>Prefer not to use the form? Reach us directly:</p>
+        <address>
+          <strong>Maplewood Community Hub</strong><br />
+          22 Elm Street, Room 1<br />
+          Maplewood, MW 10234<br /><br />
+          Email:
+          <a href="mailto:hello@maplewoodhub.org">hello@maplewoodhub.org</a
+          ><br />
+          Phone: <a href="tel:5550199">555-0199</a><br />
+          Office hours: Monday – Friday, 9 AM to 4 PM
+        </address>
+      </section>
+    </main>
+
+    <hr />
+
+    <footer>
+      <p>&copy; 2026 Maplewood Community Hub. All rights reserved.</p>
+      <p>
+        <a href="index.html">Home</a> | <a href="events.html">Events</a> |
+        <a href="contact.html">Join Us</a>
+      </p>
+    </footer>
+  </body>
+</html>
